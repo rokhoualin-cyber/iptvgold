@@ -1,0 +1,24 @@
+﻿name: iptv_gold_haydi3d
+description: IPTV GOLD - Haydi 3D Luxury Edition for Mobile and Android TV.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+  video_player: ^2.8.1
+  chewie: ^1.7.4
+  qr_flutter: ^4.1.0
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
